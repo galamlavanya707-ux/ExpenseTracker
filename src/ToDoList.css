@@ -1,0 +1,127 @@
+body{
+    background-color: antiquewhite;
+}
+button{
+
+    font-size: 1.7rem;
+    font-weight: bold;
+    padding:20px;
+    cursor: pointer;
+    border:none;
+    transition:background-color 0.5 ease;
+}
+.list{
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    margin-top: 100px;  
+    width:900px;
+    margin:40px auto;
+    padding:30px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.488);
+
+}
+.input-section{
+    display:flex;
+    gap:10px;
+    margin-bottom: 25px;
+}
+.Delete-btn{
+    background-color: blueviolet;
+    color:antiquewhite
+
+}
+.move-btn{
+    text-align: center;
+    background-color: blueviolet;
+     color:antiquewhite;
+}
+#date{
+    width:100px;
+    border-radius: 2px;
+    border-color: antiquewhite;
+
+}
+label{
+    color:black;
+    font-weight: 100;
+    font-size: 20px;
+
+}
+h1{
+    color:crimson;
+    text-align: center;
+    font-weight: 150;
+    font-size: 4rem;
+    text-decoration: wavy;
+    margin-bottom: 25px;
+
+}
+#add{
+    background: #0d6efd;
+    margin-right: 20px;
+    color: black;
+    border-radius: 3px;
+    padding: 10px;
+    cursor:pointer;
+}
+input[type="text"]{
+    font-size: 1.6rem;
+    padding:10px;
+    border: 2px solid rgba(128, 128, 128, 0.611);
+    border-radius: 5px;
+    color: rgba(0, 0, 0, 0.488);
+
+}
+.input-section input[type="date"]{
+    padding:12px;
+    border-radius:1px;
+    border:1px solid gray;
+}
+ol{
+    padding: 0;
+
+}
+li{
+    font-size: 2rem;
+    font-weight: 100;
+    padding:15px;
+    background-color: rgba(250, 235, 215, 0.875);
+    margin-bottom: 10px;
+    border: 3px solid gray;
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+}
+.tasks li{
+    display:flex;
+    align-items: center;
+    gap:20px;
+    padding:15px;
+    margin:10px 0;
+    border:1px solid gray;
+    border-radius: 8px;
+}
+.text{
+    flex:1;
+    font-size:25px;
+    color:#0d6efd;
+    font-weight: bold;
+}
+.task-datetime{
+    margin-top: 10px;
+    color:gray;
+    font-size: 10px;
+    white-space: nowrap;
+}
+.Delete-btn,.move-btn{
+    padding:8px,12px;
+    font-size: 1.24rem;
+    margin: left 12px;
+}
+.buttons{
+    display:flex;
+    flex-direction: row;
+    gap:8px;
+    flex-shrink: 0;
+}

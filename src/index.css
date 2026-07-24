@@ -1,0 +1,78 @@
+
+body{
+    background-color: antiquewhite;
+    height:100vh;
+}
+.Total{
+    display:flex;
+    justify-content:center;
+    align-items: center;
+    margin:10px 0;
+    color:rgba(240, 128, 128, 0.688);
+    font-size: 30px;
+    font-weight: bold;
+    gap:30px;
+
+}
+.mainblock{
+    width:800px;
+    margin:40px auto;
+    padding:20px;
+   border:1px solid #add;
+   border-radius: 10px;
+   box-shadow: 0 0 10px gray;
+
+}
+ input,
+ select{
+    width:80%;
+    padding:10px;
+    font-size: 16px;
+    border: 1px solid gray;
+    border-radius: 5px;
+}
+button{
+    padding:10px;
+    background: blue;
+    color: antiquewhite;
+    border: none;
+    border-radius: 5px;
+    cursor:pointer;
+}
+.transaction{
+    display:flex;
+    flex-direction: column;
+    align-items: flex-start;
+    margin: 20px auto;
+    gap:15px;
+    width:400px;
+    padding:10px;
+    border: 1px solid gray;
+    border-radius: 5px;
+}
+h1{
+    color:blue;
+    font-weight: 400;
+    font-style: normal;
+    text-align: center;
+    text-decoration: underline;
+}
+.Transaction-list{
+    display:flex;
+  flex-direction: column;
+    gap:10px;
+    padding:0;
+}
+.Transaction-list li{
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    list-style-position: inside;
+    border:1px solid #ccc;
+    padding:10px;
+    margin:10px 0;
+    border-radius: 5px;
+    font-size: 18px;
+    font-weight: 50px;
+
+}
